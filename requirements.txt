@@ -1,0 +1,9 @@
+# The offline demos here need only scikit-learn + numpy.
+scikit-learn>=1.3
+numpy>=1.24
+# For the full course assignments (cloud/local models, real tokenizer):
+# requests        # HTTP calls to Groq / Gemini / Ollama
+# beautifulsoup4  # cleaner HTML parsing than the stdlib fallback
+# tiktoken        # exact GPT token counts
+# gradio          # Assignment 2 chatbot UI
+# transformers    # Assignment 3/7 Hugging Face models
