@@ -38,17 +38,17 @@ def fetch_url(url: str) -> str:
     try:
         import requests  # optional
         return requests.get(url, timeout=20,
-                             headers={"User-Agent": "tutedude-study/1.0"}).text
+                             headers={"User-Agent": "study-summarizer/1.0"}).text
     except ImportError:
         from urllib.request import Request, urlopen
-        req = Request(url, headers={"User-Agent": "tutedude-study/1.0"})
+        req = Request(url, headers={"User-Agent": "study-summarizer/1.0"})
         with urlopen(req, timeout=20) as r:  # noqa: S310 (study tool)
             return r.read().decode("utf-8", errors="ignore")
 
 
 # ---------- clean ----------
 class _TextExtractor(HTMLParser):
-    """Collect visible text, skipping script/style/nav/footer (brief's ask)."""
+    """Collect visible text, skipping script/style/nav/footer."""
     SKIP = {"script", "style", "nav", "footer", "head"}
 
     def __init__(self):

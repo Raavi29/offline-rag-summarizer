@@ -1,5 +1,8 @@
 # Large Language Models — study guide
 
+The longer study notes for this project. Commands run from the top folder of the repo.
+
+
 This course is hands-on with real LLMs, which need free API keys (Groq, Gemini),
 a local model runner (Ollama), and sometimes a GPU (Hugging Face fine-tuning).
 Those can't run inside this study repo, so here you get:

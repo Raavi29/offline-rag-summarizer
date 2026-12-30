@@ -1,5 +1,5 @@
-"""Tests for the offline LLM-course pieces. Run: python llm/tests/test_llm.py
-(or: python -m pytest llm/tests -q)"""
+"""Tests for the offline LLM-course pieces. Run: python tests/test_llm.py
+(or: python -m pytest tests -q)"""
 import os
 import sys
 
