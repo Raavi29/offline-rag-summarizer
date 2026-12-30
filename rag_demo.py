@@ -9,7 +9,7 @@ with no API key:
     question -> retrieve top-k chunks -> build a grounded answer
 
 Swap the retriever for sentence-transformers embeddings and the answer step for
-an LLM call, and you have the production version (see GUIDE.md).
+an LLM call, and you have the production version (see docs/GUIDE.md).
 
 Run:  python rag_demo.py
 """
