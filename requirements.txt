@@ -1,0 +1,5 @@
+# Footnote runs fully offline with just these two.
+scikit-learn>=1.3
+numpy>=1.24
+# Optional: install pypdf to let footnote read .pdf files too.
+# pypdf>=4.0
